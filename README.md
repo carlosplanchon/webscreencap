@@ -3,7 +3,7 @@
 [![Tests](https://github.com/carlosplanchon/webscreencap/actions/workflows/tests.yml/badge.svg)](https://github.com/carlosplanchon/webscreencap/actions/workflows/tests.yml)
 [![Python versions](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2Fcarlosplanchon%2Fwebscreencap%2Fmain%2Fpyproject.toml)](https://github.com/carlosplanchon/webscreencap/blob/main/pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/webscreencap)
+[![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/webscreencap)
 
 A microservice that captures screenshots and HTML content from URLs asynchronously using **FastAPI** and **TaskIQ**, leveraging **Node.js** with **Patchright** (a Playwright patched to avoid bot detection) and **Google Chrome** behind the scenes. Captured artifacts (screenshots, HTML) are uploaded to an S3-compatible storage (e.g., Tigris, MinIO, AWS S3).
 
